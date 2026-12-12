@@ -1,0 +1,389 @@
+{
+ "generatedAt": "2026-12-12T04:55:13Z",
+ "protocol": "sstp",
+ "schema": 1,
+ "servers": [
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-192",
+   "ip": "219.100.37.209",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 20,
+   "published_sessions": 198,
+   "published_speed_bps": 275533633,
+   "published_uptime_ms": 4225005894,
+   "score": 3083772,
+   "sstp_host": "public-vpn-192.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-221",
+   "ip": "219.100.37.184",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:46Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 8,
+   "published_sessions": 61,
+   "published_speed_bps": 274990027,
+   "published_uptime_ms": 4224999281,
+   "score": 2939876,
+   "sstp_host": "public-vpn-221.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-105",
+   "ip": "219.100.37.85",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:46Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 13,
+   "published_sessions": 101,
+   "published_speed_bps": 488089544,
+   "published_uptime_ms": 4225044138,
+   "score": 2763058,
+   "sstp_host": "public-vpn-105.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-118",
+   "ip": "219.100.37.87",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:46Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 20,
+   "published_sessions": 91,
+   "published_speed_bps": 291179620,
+   "published_uptime_ms": 4225025116,
+   "score": 2719177,
+   "sstp_host": "public-vpn-118.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-97",
+   "ip": "219.100.37.83",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 155,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 20,
+   "published_sessions": 140,
+   "published_speed_bps": 538092405,
+   "published_uptime_ms": 4225017360,
+   "score": 2706090,
+   "sstp_host": "public-vpn-97.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-102",
+   "ip": "219.100.37.32",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 154,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 14,
+   "published_sessions": 104,
+   "published_speed_bps": 409809140,
+   "published_uptime_ms": 4225000818,
+   "score": 2699471,
+   "sstp_host": "public-vpn-102.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-64",
+   "ip": "219.100.37.23",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:46Z",
+    "tcp_ms": 155,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 25,
+   "published_sessions": 79,
+   "published_speed_bps": 283260152,
+   "published_uptime_ms": 4225016987,
+   "score": 2634367,
+   "sstp_host": "public-vpn-64.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-205",
+   "ip": "219.100.37.214",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:46Z",
+    "tcp_ms": 154,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 16,
+   "published_sessions": 88,
+   "published_speed_bps": 336720055,
+   "published_uptime_ms": 4225039770,
+   "score": 2305359,
+   "sstp_host": "public-vpn-205.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-200",
+   "ip": "219.100.37.213",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 154,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 18,
+   "published_sessions": 62,
+   "published_speed_bps": 256021954,
+   "published_uptime_ms": 4225031216,
+   "score": 2137223,
+   "sstp_host": "public-vpn-200.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-38",
+   "ip": "219.100.37.2",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:46Z",
+    "tcp_ms": 156,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 10,
+   "published_sessions": 91,
+   "published_speed_bps": 893990688,
+   "published_uptime_ms": 4225049015,
+   "score": 2005572,
+   "sstp_host": "public-vpn-38.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-127",
+   "ip": "219.100.37.63",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 153,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 10,
+   "published_sessions": 77,
+   "published_speed_bps": 460978617,
+   "published_uptime_ms": 4224997241,
+   "score": 1838169,
+   "sstp_host": "public-vpn-127.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-147",
+   "ip": "219.100.37.119",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 10,
+   "published_sessions": 114,
+   "published_speed_bps": 278179132,
+   "published_uptime_ms": 4224994475,
+   "score": 1642951,
+   "sstp_host": "public-vpn-147.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-151",
+   "ip": "219.100.37.120",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 17,
+   "published_sessions": 82,
+   "published_speed_bps": 435214377,
+   "published_uptime_ms": 4225029532,
+   "score": 1595202,
+   "sstp_host": "public-vpn-151.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-222",
+   "ip": "219.100.37.183",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 153,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 20,
+   "published_sessions": 72,
+   "published_speed_bps": 496066717,
+   "published_uptime_ms": 4225010412,
+   "score": 1594128,
+   "sstp_host": "public-vpn-222.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-114",
+   "ip": "219.100.37.60",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:47Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 15,
+   "published_sessions": 64,
+   "published_speed_bps": 229679929,
+   "published_uptime_ms": 4225020285,
+   "score": 1521977,
+   "sstp_host": "public-vpn-114.opengw.net"
+  },
+  {
+   "country": "Romania",
+   "country_code": "RO",
+   "host": "opengw",
+   "ip": "217.138.212.62",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:48Z",
+    "tcp_ms": 153,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 3,
+   "published_sessions": 145,
+   "published_speed_bps": 534969123,
+   "published_uptime_ms": 1518005064,
+   "score": 1444548,
+   "sstp_host": "opengw.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "laud",
+   "ip": "115.179.206.241",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:48Z",
+    "tcp_ms": 164,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 13,
+   "published_sessions": 159,
+   "published_speed_bps": 366914380,
+   "published_uptime_ms": 4120940064,
+   "score": 1409448,
+   "sstp_host": "laud.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-261",
+   "ip": "219.100.37.192",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:48Z",
+    "tcp_ms": 153,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 8,
+   "published_sessions": 72,
+   "published_speed_bps": 234347035,
+   "published_uptime_ms": 4224999004,
+   "score": 1387810,
+   "sstp_host": "public-vpn-261.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-234",
+   "ip": "219.100.37.172",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:48Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 18,
+   "published_sessions": 46,
+   "published_speed_bps": 290850436,
+   "published_uptime_ms": 4224978188,
+   "score": 1372922,
+   "sstp_host": "public-vpn-234.opengw.net"
+  },
+  {
+   "country": "Japan",
+   "country_code": "JP",
+   "host": "public-vpn-202",
+   "ip": "219.100.37.197",
+   "port": 443,
+   "probe": {
+    "cert_sha256": "D667035E286503C73A2EEEC34C478C365AC150CFB5D0BC0CED99196D285C62FF",
+    "checked_at": "2026-12-12T04:53:48Z",
+    "tcp_ms": 152,
+    "tls_trusted": true
+   },
+   "published_ping_ms": 21,
+   "published_sessions": 95,
+   "published_speed_bps": 288253667,
+   "published_uptime_ms": 4225027664,
+   "score": 1334352,
+   "sstp_host": "public-vpn-202.opengw.net"
+  }
+ ],
+ "source": "vpngate.net",
+ "validForSeconds": 7200
+}
